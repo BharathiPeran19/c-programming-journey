@@ -1,0 +1,16 @@
+.vscode/
+hello
+*.exe
+*.out
+*.o
+*.tmp
+*.swp
+
+# Compiled Linux executables
+UNIT_1/Add_Number
+UNIT_1/Armstrong
+UNIT_1/Swap_Number
+UNIT_1/Temperature
+UNIT_2/Odd_Even
+UNIT_2/Scientific_Calculator
+UNIT_3/Prime_Number
